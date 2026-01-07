@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" aria-labelledby="title" role="img">
+  <title id="title">Kommunikation Thumbnail</title>
+  <rect width="800" height="600" fill="#f0f4ff"/>
+  
+  <!-- Chat Bubble 1 -->
+  <path d="M150 150 H550 A 30 30 0 0 1 580 180 V 350 A 30 30 0 0 1 550 380 H 200 L 120 450 V 180 A 30 30 0 0 1 150 150 Z" fill="white" stroke="#e8f0ff" stroke-width="2"/>
+  <rect x="180" y="200" width="300" height="20" rx="10" fill="#e8f0ff"/>
+  <rect x="180" y="240" width="200" height="20" rx="10" fill="#e8f0ff"/>
+  
+  <!-- Chat Bubble 2 -->
+  <path d="M650 450 H250 A 30 30 0 0 1 220 420 V 250 A 30 30 0 0 1 250 220 H 600 V 480 Z" fill="#0b5fff" transform="translate(50, -50)"/>
+  
+  <!-- User Icons -->
+  <circle cx="200" cy="500" r="15" fill="#6b7785"/> 
+  <circle cx="250" cy="500" r="15" fill="#0b5fff"/> 
+  <circle cx="300" cy="500" r="15" fill="#6b7785"/> 
+</svg>

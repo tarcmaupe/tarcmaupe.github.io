@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NovaSoft — Webshop für Produktivität</title>
+  <meta name="description" content="NovaSoft — Einfache und sichere Business-Software als Abo oder Einmalkauf. Barrierefrei und datenschutzkonform.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="NovaSoft Startseite">
+        <img src="assets/logo-icon.svg" alt="" class="logo-icon" aria-hidden="true" width="48" height="48">
+        <span class="brand">NovaSoft</span>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="zuganglichkeit.html">Barrierefreiheit</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">NovaSoft — Produktivitätssoftware für kleine Teams</h1>
+      <p class="lead">Organisieren, planen und auswerten — mit einer schlanken, barrierefreien Anwendung. Wähle zwischen Abo, Einmalkauf oder Freemium.</p>
+      <p>
+        <a class="btn primary" href="shop.html">Zum Shop</a>
+        <a class="btn" href="about.html">Mehr erfahren</a>
+      </p>
+    </section>
+
+    <section class="features" aria-labelledby="features-title">
+      <h2 id="features-title">Was NovaSoft bietet</h2>
+      <ul>
+        <li>
+          <h3>Projektmanagement</h3>
+          <p>Aufgaben, Zeitpläne und Reports — übersichtlich und flexibel.</p>
+        </li>
+        <li>
+          <h3>Team-Kommunikation</h3>
+          <p>Barrierefreie Chats und Benachrichtigungen mit hoher Sicherheit.</p>
+        </li>
+        <li>
+          <h3>Analyse & Reports</h3>
+          <p>Datengestützte Einblicke zur Optimierung Ihrer Prozesse.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="products" aria-labelledby="products-title">
+      <h2 id="products-title">Unsere Produkte</h2>
+      <div class="grid">
+        <article class="card" aria-labelledby="p1-title">
+          <img src="assets/product-pm.svg" role="img" alt="Illustration: Kalender und Aufgabenliste auf einem Tablet"/>
+          <h3 id="p1-title">NovaCore — Team Edition</h3>
+          <p class="price">Abo: €9,90/Monat • Einmalkauf: €199</p>
+          <p>Vollständige Funktionen für kleine Teams (bis 10 Nutzer).</p>
+          <p><button class="btn buy" data-product="NovaCore">Kaufen (Mock)</button></p>
+        </article>
+
+        <article class="card" aria-labelledby="p2-title">
+          <img src="assets/product-comms.svg" role="img" alt="Illustration: Chat-Blasen und Benutzer-Icons"/>
+          <h3 id="p2-title">NovaLite — Einsteiger</h3>
+          <p class="price">Freemium • Upgrade €4,90/Monat</p>
+          <p>Leichte Einstiegsversion für Einzelpersonen und Freelancer.</p>
+          <p><button class="btn buy" data-product="NovaLite">Kaufen (Mock)</button></p>
+        </article>
+
+        <article class="card" aria-labelledby="p3-title">
+          <img src="assets/product-analytics.svg" role="img" alt="Illustration: Balken- und Tortendiagramme"/>
+          <h3 id="p3-title">NovaInsights — Reporting</h3>
+          <p class="price">Addon: €29/Monat</p>
+          <p>Erweiterte Analysen und Export-Optionen.</p>
+          <p><button class="btn buy" data-product="NovaInsights">Kaufen (Mock)</button></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Sind Sie bereit, produktiver zu werden?</h2>
+      <p>Probieren Sie die kostenlose Version oder buchen Sie ein Demo.</p>
+      <p><a class="btn primary" href="kontakt.html">Demo anfordern</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <nav aria-label="Footer Navigation">
+        <ul>
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="lizenz.html">Lizenz</a></li>
+          <li><a href="credits.md">Credits & Lizenzen</a></li>
+          <li><a href="zuganglichkeit.html">Barrierefreiheit</a></li>
+        </ul>
+      </nav>
+      <p>&copy; 2026 NovaSoft GmbH • Standort: Wien, Österreich</p>
+    </div>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie Hinweis" hidden>
+    <p>Wir verwenden Cookies zur Messung der Nutzung (nur Mock). Durch die Nutzung der Website stimmen Sie zu.</p>
+    <p><button id="accept-cookies" class="btn">Akzeptieren</button></p>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

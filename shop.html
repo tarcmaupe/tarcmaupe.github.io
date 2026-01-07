@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Shop — NovaSoft Produkte</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="NovaSoft Startseite">
+        <img src="assets/logo-icon.svg" alt="" class="logo-icon" aria-hidden="true" width="48" height="48">
+        <span class="brand">NovaSoft</span>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="about.html">Über uns</a></li>
+          <li><a href="zuganglichkeit.html">Barrierefreiheit</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Shop</h1>
+    <p>Im Shop können Sie Produkte auswählen. Kauf-Prozesse sind hier bewusst gemockt (kein echtes Bezahlsystem).</p>
+
+    <section aria-labelledby="products-title">
+      <h2 id="products-title">Produkte</h2>
+
+      <div class="products-grid">
+        <article class="product-card card" data-id="novacore" data-name="NovaCore — Team Edition" data-price="199">
+          <img src="assets/product-pm.svg" alt="Illustration: Kalender und Aufgabenliste auf einem Tablet">
+          <h3>NovaCore — Team Edition</h3>
+          <p class="price">Abo: €9,90/Monat • Einmalkauf: €199</p>
+          <p>Vollständige Funktionen für kleine Teams (bis 10 Nutzer).</p>
+          <p><button class="btn add-to-cart" data-product-id="novacore">In den Warenkorb</button></p>
+        </article>
+
+        <article class="product-card card" data-id="novalite" data-name="NovaLite — Einsteiger" data-price="0">
+          <img src="assets/product-comms.svg" alt="Illustration: Chat-Blasen und Benutzer-Icons">
+          <h3>NovaLite — Einsteiger</h3>
+          <p class="price">Freemium • Upgrade €4,90/Monat</p>
+          <p>Leichte Einstiegsversion für Einzelpersonen und Freelancer.</p>
+          <p><button class="btn add-to-cart" data-product-id="novalite">In den Warenkorb</button></p>
+        </article>
+
+        <article class="product-card card" data-id="novainsights" data-name="NovaInsights — Reporting" data-price="29">
+          <img src="assets/product-analytics.svg" alt="Illustration: Balken- und Tortendiagramme">
+          <h3>NovaInsights — Reporting</h3>
+          <p class="price">Addon: €29/Monat</p>
+          <p>Erweiterte Analysen und Export-Optionen.</p>
+          <p><button class="btn add-to-cart" data-product-id="novainsights">In den Warenkorb</button></p>
+        </article>
+      </div>
+
+      <div class="shop-toolbar">
+        <button id="cart-toggle" class="btn cart-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="cart-drawer">
+          Warenkorb <span id="cart-count" class="cart-count" aria-hidden="true">0</span>
+        </button>
+      </div>
+
+      <div id="cart-drawer" class="cart-drawer" role="dialog" aria-label="Warenkorb" hidden>
+        <h3>Warenkorb</h3>
+        <ul class="cart-items"></ul>
+        <div class="cart-total">Gesamt: <strong id="cart-total">€0</strong></div>
+        <div class="cart-actions">
+          <button id="checkout" class="btn primary">Zur Kasse (Mock)</button>
+          <button id="close-cart" class="btn">Schließen</button>
+        </div>
+      </div>
+
+    </section>
+
+    <section>
+      <h2>Bezahlmodelle</h2>
+      <ul>
+        <li><strong>Abonnement:</strong> Monatlich kündbar, inkl. Update-Service und Support.</li>
+        <li><strong>Einmalkauf:</strong> Lebenslange Nutzung der gekauften Version, optionale kostenpflichtige Upgrades.</li>
+        <li><strong>Freemium:</strong> Basisfunktionen kostenlos, Premium-Features gegen Abo.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 NovaSoft GmbH</p>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
