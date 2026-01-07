@@ -111,5 +111,1269 @@
   </div>
 
   <script src="script.js" defer></script>
+</body>=======
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FocusFlow - Die intelligente Produktivitätssoftware für Teams und Einzelpersonen. Jetzt kostenlos testen!">
+    <title>FocusFlow - Produktivität neu gedacht | ProductiveLab GmbH</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #1e40af;
+            --accent-color: #60a5fa;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --white: #ffffff;
+            --border: #e5e7eb;
+            --success: #10b981;
+            --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-main);
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        /* Skip to main content link for accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary-color);
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            z-index: 100;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            color: var(--primary-color);
+            outline: 2px solid var(--primary-color);
+            outline-offset: 2px;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(135deg, var(--bg-light) 0%, var(--white) 100%);
+            border-radius: 12px;
+            margin-bottom: 3rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background-color 0.3s, transform 0.2s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .cta-button:hover,
+        .cta-button:focus {
+            background-color: var(--secondary-color);
+            transform: translateY(-2px);
+            outline: 2px solid var(--primary-color);
+            outline-offset: 2px;
+        }
+
+        .section {
+            margin-bottom: 4rem;
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .section h3 {
+            font-size: 1.5rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        /* Pricing Cards */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border: 2px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .pricing-card:hover,
+        .pricing-card:focus-within {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .pricing-card.featured {
+            border-color: var(--primary-color);
+            position: relative;
+        }
+
+        .featured-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: var(--primary-color);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+
+        .pricing-card h3 {
+            margin-top: 0;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin: 1rem 0;
+        }
+
+        .price-period {
+            font-size: 1rem;
+            color: var(--text-light);
+            font-weight: normal;
+        }
+
+        .features-list {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+
+        .features-list li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .features-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--success);
+            font-weight: bold;
+        }
+
+        /* Brands Section */
+        .brands-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .brand-card {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .brand-logo {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .brand-name {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: var(--primary-color);
+        }
+
+        .nizza-class {
+            background: var(--primary-color);
+            color: white;
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.875rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Forms */
+        .contact-form {
+            max-width: 600px;
+            margin: 2rem 0;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: var(--font-main);
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .required {
+            color: #dc2626;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background: var(--white);
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+        }
+
+        th {
+            background-color: var(--bg-light);
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        tr:hover {
+            background-color: var(--bg-light);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-dark);
+            color: var(--white);
+            padding: 3rem 2rem 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover,
+        .footer-section a:focus {
+            color: var(--accent-color);
+            outline: 2px solid var(--accent-color);
+            outline-offset: 2px;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-light);
+        }
+
+        /* Content sections styling */
+        .content-box {
+            background: var(--bg-light);
+            padding: 2rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .info-card {
+            background: var(--white);
+            padding: 1.5rem;
+            border-left: 4px solid var(--primary-color);
+            border-radius: 4px;
+        }
+
+        .info-card h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                gap: 0.5rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            table {
+                font-size: 0.875rem;
+            }
+
+            th, td {
+                padding: 0.5rem;
+            }
+        }
+
+        /* High contrast mode support */
+        @media (prefers-contrast: high) {
+            :root {
+                --primary-color: #0000ee;
+                --text-dark: #000000;
+                --border: #000000;
+            }
+        }
+
+        /* Print styles */
+        @media print {
+            header, footer, .cta-button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+
+    <header role="banner">
+        <nav role="navigation" aria-label="Hauptnavigation">
+            <a href="#home" class="logo" aria-label="FocusFlow Startseite">FocusFlow</a>
+            <ul class="nav-links">
+                <li><a href="#produkt">Produkt</a></li>
+                <li><a href="#preise">Preise</a></li>
+                <li><a href="#ueber-uns">Über uns</a></li>
+                <li><a href="#lizenz">Lizenz</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+                <li><a href="#datenschutz">Datenschutz</a></li>
+                <li><a href="#impressum">Impressum</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <h1>Produktivität neu gedacht</h1>
+            <p>FocusFlow hilft Teams und Einzelpersonen, fokussiert zu arbeiten und mehr zu erreichen. Mit KI-gestützter Priorisierung und intuitiven Tools.</p>
+            <a href="#preise" class="cta-button">Jetzt kostenlos starten</a>
+        </section>
+
+        <!-- Product Section -->
+        <section id="produkt" class="section">
+            <h2>Was ist FocusFlow?</h2>
+            <p>FocusFlow ist eine moderne Produktivitätssoftware, die intelligente Automatisierung mit bewährten Zeitmanagement-Methoden kombiniert. Unsere Software hilft Ihnen, Ablenkungen zu minimieren und Ihre wichtigsten Aufgaben zu priorisieren.</p>
+            
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>🎯 KI-gestützte Priorisierung</h4>
+                    <p>Unsere KI analysiert Ihre Aufgaben und schlägt die optimale Reihenfolge vor, basierend auf Deadlines, Wichtigkeit und Ihrem Arbeitsstil.</p>
+                </div>
+                <div class="info-card">
+                    <h4>⏱️ Fokus-Modus</h4>
+                    <p>Integrierter Pomodoro-Timer mit Website-Blocker und Do-Not-Disturb-Funktion für maximale Konzentration.</p>
+                </div>
+                <div class="info-card">
+                    <h4>👥 Team-Kollaboration</h4>
+                    <p>Arbeiten Sie nahtlos mit Ihrem Team zusammen. Echtzeit-Updates und geteilte Projekte machen Zusammenarbeit einfach.</p>
+                </div>
+                <div class="info-card">
+                    <h4>📊 Detaillierte Analysen</h4>
+                    <p>Verstehen Sie Ihre Produktivitätsmuster mit ausführlichen Reports und Insights.</p>
+                </div>
+            </div>
+
+            <h3>Zielgruppe</h3>
+            <p>FocusFlow wurde entwickelt für Freelancer, Remote-Teams, Studierende, Kreativagenturen und alle, die ihre Produktivität steigern möchten. Egal ob Sie alleine arbeiten oder im Team – FocusFlow passt sich Ihren Bedürfnissen an.</p>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="preise" class="section">
+            <h2>Unsere Preise</h2>
+            <p>Wählen Sie das passende Paket für Ihre Bedürfnisse. Alle Pakete können jederzeit gekündigt werden.</p>
+            
+            <div class="pricing-grid">
+                <article class="pricing-card">
+                    <h3>Free</h3>
+                    <div class="price">0€<span class="price-period">/Monat</span></div>
+                    <ul class="features-list">
+                        <li>Bis zu 5 Projekte</li>
+                        <li>Basis Aufgabenverwaltung</li>
+                        <li>Pomodoro-Timer</li>
+                        <li>Mobile App</li>
+                        <li>E-Mail Support</li>
+                    </ul>
+                    <button class="cta-button" onclick="alert('Demo: Kostenlose Registrierung würde hier starten')">Kostenlos starten</button>
+                </article>
+
+                <article class="pricing-card featured">
+                    <span class="featured-badge">Beliebt</span>
+                    <h3>Pro</h3>
+                    <div class="price">9,99€<span class="price-period">/Monat</span></div>
+                    <ul class="features-list">
+                        <li>Unbegrenzte Projekte</li>
+                        <li>KI-Priorisierung</li>
+                        <li>Erweiterte Analysen</li>
+                        <li>Integrationen</li>
+                        <li>Prioritäts-Support</li>
+                        <li>Daten-Export</li>
+                    </ul>
+                    <button class="cta-button" onclick="alert('Demo: Pro-Abo würde hier abgeschlossen')">Pro wählen</button>
+                </article>
+
+                <article class="pricing-card">
+                    <h3>Team</h3>
+                    <div class="price">24,99€<span class="price-period">/Monat</span></div>
+                    <ul class="features-list">
+                        <li>Alles aus Pro</li>
+                        <li>Bis zu 10 Teammitglieder</li>
+                        <li>Team-Dashboards</li>
+                        <li>Gemeinsame Projekte</li>
+                        <li>Admin-Funktionen</li>
+                        <li>24/7 Support</li>
+                    </ul>
+                    <button class="cta-button" onclick="alert('Demo: Team-Abo würde hier abgeschlossen')">Team wählen</button>
+                </article>
+
+                <article class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">Individuell</div>
+                    <ul class="features-list">
+                        <li>Alles aus Team</li>
+                        <li>Unbegrenzte Nutzer</li>
+                        <li>On-Premise Option</li>
+                        <li>SSO Integration</li>
+                        <li>Dedizierter Account Manager</li>
+                        <li>SLA Garantie</li>
+                    </ul>
+                    <button class="cta-button" onclick="alert('Demo: Kontaktformular für Enterprise würde sich öffnen')">Kontakt aufnehmen</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- About Us / Brands Section -->
+        <section id="ueber-uns" class="section">
+            <h2>Über ProductiveLab</h2>
+            <p>ProductiveLab GmbH wurde 2023 in Wien gegründet mit der Mission, Produktivität durch intelligente Software zu vereinfachen. Unser Team von 12 engagierten Mitarbeitern arbeitet täglich daran, FocusFlow zur besten Produktivitätslösung am Markt zu machen.</p>
+
+            <h3>Unsere Marken</h3>
+            <p>Wir haben drei eigenständige Markenformen entwickelt, die verschiedene Aspekte unseres Unternehmens repräsentieren:</p>
+
+            <div class="brands-grid">
+                <article class="brand-card">
+                    <div class="brand-logo">🎯</div>
+                    <div class="brand-name">FocusFlow</div>
+                    <p><strong>Bildmarke</strong> - Das Ziel-Symbol steht für Fokus und das Erreichen von Zielen.</p>
+                    <span class="nizza-class">Klasse 9: Software</span>
+                    <p style="margin-top: 1rem; font-size: 0.875rem; color: var(--text-light);">Repräsentiert unser Hauptprodukt und symbolisiert zielgerichtetes Arbeiten.</p>
+                </article>
+
+                <article class="brand-card">
+                    <div class="brand-logo" style="font-size: 2rem; font-weight: bold;">ProductiveLab</div>
+                    <div class="brand-name" style="color: var(--text-dark);">ProductiveLab</div>
+                    <p><strong>Wortmarke</strong> - Der Unternehmensname als eigenständige Marke.</p>
+                    <span class="nizza-class">Klasse 42: IT-Dienstleistungen</span>
+                    <p style="margin-top: 1rem; font-size: 0.875rem; color: var(--text-light);">Unsere Unternehmensmarke für alle Dienstleistungen und Produkte.</p>
+                </article>
+
+                <article class="brand-card">
+                    <div class="brand-logo">⚡</div>
+                    <div class="brand-name">PowerMode</div>
+                    <p><strong>Bildmarke</strong> - Der Blitz symbolisiert schnelle, energiegeladene Produktivität.</p>
+                    <span class="nizza-class">Klasse 41: Schulungen</span>
+                    <p style="margin-top: 1rem; font-size: 0.875rem; color: var(--text-light);">Unsere Marke für Produktivitäts-Workshops und Trainings.</p>
+                </article>
+            </div>
+
+            <div class="content-box" style="margin-top: 2rem;">
+                <h4>Markenschutz und Recherche</h4>
+                <p>Alle unsere Marken wurden vor der Anmeldung umfassend recherchiert. Wir haben:</p>
+                <ul style="margin-left: 2rem; margin-top: 1rem;">
+                    <li>EUIPO eSearch für europäische Marken durchsucht</li>
+                    <li>TMview für internationale Markenrecherche genutzt</li>
+                    <li>Domainverfügbarkeit geprüft</li>
+                    <li>Ähnlichkeitsanalysen durchgeführt</li>
+                    <li>Branchenspezifische Recherchen in unseren Nizza-Klassen vorgenommen</li>
+                </ul>
+                <p style="margin-top: 1rem;">Unsere Marken vermeiden bewusst generische Begriffe und setzen auf eigenständige, unterscheidungskräftige Gestaltung.</p>
+            </div>
+        </section>
+
+        <!-- License Section -->
+        <section id="lizenz" class="section">
+            <h2>Lizenzbedingungen</h2>
+            
+            <h3>Erworbene Nutzungsrechte</h3>
+            <div class="content-box">
+                <p>Mit dem Erwerb einer FocusFlow-Lizenz erhalten Sie folgende Rechte:</p>
+                <ul style="margin-left: 2rem; margin-top: 1rem;">
+                    <li><strong>Nutzungsrecht:</strong> Sie dürfen die Software für den vereinbarten Zeitraum (monatlich oder jährlich) nutzen.</li>
+                    <li><strong>Installation:</strong> Sie dürfen die Software auf allen Ihren Geräten installieren (Desktop, Laptop, Mobilgeräte).</li>
+                    <li><strong>Updates:</strong> Sie erhalten während der Laufzeit alle Software-Updates und Sicherheitspatches kostenlos.</li>
+                    <li><strong>Support:</strong> Sie haben Zugang zu unserem Kundensupport gemäß Ihrem gewählten Paket.</li>
+                    <li><strong>Datenexport:</strong> Sie können Ihre Daten jederzeit im JSON- oder CSV-Format exportieren.</li>
+                    <li><strong>Team-Lizenzen:</strong> Bei Team- und Enterprise-Lizenzen dürfen Sie die Software mit der vereinbarten Anzahl an Nutzern teilen.</li>
+                </ul>
+            </div>
+
+            <h3>Beim Unternehmen verbleibende Rechte</h3>
+            <div class="content-box">
+                <p>ProductiveLab GmbH behält sich folgende Rechte vor:</p>
+                <ul style="margin-left: 2rem; margin-top: 1rem;">
+                    <li><strong>Urheberrecht:</strong> Alle Rechte am Quellcode, Design und geistigem Eigentum verbleiben bei ProductiveLab GmbH.</li>
+                    <li><strong>Markenrechte:</strong> Die Marken "FocusFlow", "ProductiveLab" und "PowerMode" sowie alle Logos sind geschützt.</li>
+                    <li><strong>Weiterentwicklung:</strong> Wir behalten uns das Recht vor, die Software weiterzuentwickeln und zu modifizieren.</li>
+                    <li><strong>Lizenzbeendigung:</strong> Bei Verstößen gegen die Nutzungsbedingungen können wir die Lizenz widerrufen.</li>
+                </ul>
+            </div>
+
+            <h3>Einschränkungen</h3>
+            <div class="content-box">
+                <p>Folgende Handlungen sind ausdrücklich untersagt:</p>
+                <ul style="margin-left: 2rem; margin-top: 1rem;">
+                    <li>Dekompilierung, Reverse Engineering oder Disassemblierung der Software</li>
+                    <li>Weitergabe, Vermietung oder Verkauf der Software an Dritte</li>
+                    <li>Entfernen oder Verändern von Copyright-Hinweisen</li>
+                    <li>Nutzung der Software für illegale Zwecke</li>
+                    <li>Umgehung technischer Schutzmaßnahmen</li>
+                </ul>
+            </div>
+
+            <h3>Haftungsbeschränkungen</h3>
+            <div class="content-box">
+                <p><strong>Gewährleistung:</strong> Wir bemühen uns, FocusFlow fehlerfrei bereitzustellen, können jedoch keine Garantie für absolute Fehlerfreiheit geben. Die Software wird "wie besehen" bereitgestellt.</p>
+                
+                <p style="margin-top: 1rem;"><strong>Haftungsausschluss:</strong> ProductiveLab GmbH haftet nicht für:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Datenverlust durch Fehlfunktionen (wir empfehlen regelmäßige Backups)</li>
+                    <li>Indirekte Schäden, entgangenen Gewinn oder Folgeschäden</li>
+                    <li>Ausfallzeiten durch Wartungsarbeiten (nach vorheriger Ankündigung)</li>
+                    <li>Schäden durch unsachgemäße Nutzung der Software</li>
+                    <li>Inkompatibilitäten mit Drittsoftware</li>
+                </ul>
+
+                <p style="margin-top: 1rem;"><strong>Haftungshöchstgrenze:</strong> Unsere Haftung ist auf die von Ihnen in den letzten 12 Monaten gezahlten Lizenzgebühren begrenzt, soweit gesetzlich zulässig. Bei kostenlosen Versionen ist unsere Haftung ausgeschlossen.</p>
+            </div>
+        </section>
+
+        <!-- Datenschutz Section -->
+        <section id="datenschutz" class="section">
+            <h2>Datenschutzerklärung</h2>
+            <p><strong>Gültig ab:</strong> Januar 2026 | <strong>Letzte Aktualisierung:</strong> Januar 2026</p>
+
+            <h3>1. Verantwortlicher</h3>
+            <div class="content-box">
+                <p><strong>ProductiveLab GmbH</strong><br>
+                Adresse: Technologistrasse 42, 1020 Wien, Österreich<br>
+                E-Mail: datenschutz@productivelab.at<br>
+                Website: www.focusflow.at</p>
+            </div>
+
+            <h3>2. Allgemeines</h3>
+            <div class="content-box">
+                <p>ProductiveLab GmbH ("wir" oder "uns") nimmt den Datenschutz sehr ernst. Diese Datenschutzerklärung erklärt, wie wir personenbezogene Daten sammeln, verarbeiten und schützen.</p>
+                <p style="margin-top: 1rem;">Wir verarbeiten Daten nach der Datenschutz-Grundverordnung (DSGVO) und österreichischem Datenschutzgesetz.</p>
+            </div>
+
+            <h3>3. Erhobene Daten</h3>
+            <div class="content-box">
+                <h4>Bei der Registrierung und Kontoanmeldung:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>E-Mail-Adresse</li>
+                    <li>Benutzername</li>
+                    <li>Passwort (verschlüsselt)</li>
+                    <li>Name und optional: Unternehmen, Position</li>
+                    <li>Telefonnummer (optional)</li>
+                </ul>
+
+                <h4 style="margin-top: 1rem;">Beim Kontaktformular:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Name</li>
+                    <li>E-Mail-Adresse</li>
+                    <li>Nachrichteninhalt</li>
+                    <li>Anfragekategorie</li>
+                </ul>
+
+                <h4 style="margin-top: 1rem;">Automatisch erfasste Daten:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>IP-Adresse</li>
+                    <li>Browser-Informationen</li>
+                    <li>Besuchte Seiten und Funktionen</li>
+                    <li>Zeitstempel von Aktivitäten</li>
+                    <li>Geräteinformationen</li>
+                </ul>
+            </div>
+
+            <h3>4. Rechtsgrundlagen der Verarbeitung</h3>
+            <div class="content-box">
+                <ul style="margin-left: 2rem;">
+                    <li><strong>Art. 6(1)(a) DSGVO:</strong> Ihre ausdrückliche Einwilligung (z.B. Newsletter)</li>
+                    <li><strong>Art. 6(1)(b) DSGVO:</strong> Vertrag mit Ihnen (Software-Nutzung)</li>
+                    <li><strong>Art. 6(1)(c) DSGVO:</strong> Erfüllung gesetzlicher Verpflichtungen (Buchhaltung, Steuern)</li>
+                    <li><strong>Art. 6(1)(f) DSGVO:</strong> Berechtigte Interessen (Website-Sicherheit, Betrug-Prävention)</li>
+                </ul>
+            </div>
+
+            <h3>5. Cookies und Tracking</h3>
+            <div class="content-box">
+                <h4>Essenzielle Cookies:</h4>
+                <p>Diese Cookies sind für die Funktionalität der Website notwendig (z.B. Login-Sessions). Sie werden ohne Ihre Zustimmung gesetzt.</p>
+
+                <h4 style="margin-top: 1rem;">Optionale Cookies:</h4>
+                <p>Wir verwenden optionale Cookies für Analytics (Google Analytics) und Vermarktung. Diese setzen wir nur mit Ihrer Einwilligung.</p>
+
+                <h4 style="margin-top: 1rem;">Cookies deaktivieren:</h4>
+                <p>Sie können Cookies in Ihren Browser-Einstellungen deaktivieren, was jedoch die Funktionalität beeinträchtigen kann.</p>
+            </div>
+
+            <h3>6. Weitergabe von Daten</h3>
+            <div class="content-box">
+                <p>Wir geben Ihre Daten nicht an Dritte weiter, außer:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Mit Ihrer ausdrücklichen Zustimmung</li>
+                    <li>An Dienstleister, die uns unterstützen (z.B. E-Mail-Provider, Cloud-Hosting) - alle unter Datenschutzverträgen</li>
+                    <li>An Behörden, wenn gesetzlich vorgeschrieben</li>
+                    <li>Bei Geschäftsübernahmen oder Fusionen</li>
+                </ul>
+            </div>
+
+            <h3>7. Datenaufbewahrung</h3>
+            <div class="content-box">
+                <table>
+                    <tr>
+                        <th>Datentyp</th>
+                        <th>Aufbewahrungsdauer</th>
+                    </tr>
+                    <tr>
+                        <td>Kontodaten (aktive Nutzer)</td>
+                        <td>Solange das Konto aktiv ist + 30 Tage nach Löschung</td>
+                    </tr>
+                    <tr>
+                        <td>Kontodaten (gelöschte Accounts)</td>
+                        <td>30 Tage, dann vollständige Löschung</td>
+                    </tr>
+                    <tr>
+                        <td>Projektdaten</td>
+                        <td>Solange das Abonnement aktiv ist</td>
+                    </tr>
+                    <tr>
+                        <td>Kontaktformular-Anfragen</td>
+                        <td>6 Monate</td>
+                    </tr>
+                    <tr>
+                        <td>Log-Dateien/Analytics</td>
+                        <td>12 Monate</td>
+                    </tr>
+                    <tr>
+                        <td>Rechnungsdaten</td>
+                        <td>7 Jahre (gesetzliche Aufbewahrung)</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h3>8. Ihre Rechte</h3>
+            <div class="content-box">
+                <p>Sie haben folgende Rechte gegenüber ProductiveLab GmbH:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li><strong>Auskunftsrecht:</strong> Erfahren Sie, welche Daten wir über Sie speichern</li>
+                    <li><strong>Berichtigungsrecht:</strong> Lassen Sie fehlerhafte Daten korrigieren</li>
+                    <li><strong>Löschungsrecht:</strong> Fordern Sie Löschung Ihrer Daten an (mit Ausnahmen)</li>
+                    <li><strong>Einschränkungsrecht:</strong> Begrenzen Sie die Verarbeitung Ihrer Daten</li>
+                    <li><strong>Datenportabilität:</strong> Erhalten Sie Ihre Daten in strukturierter Form</li>
+                    <li><strong>Widerspruchsrecht:</strong> Widersprechen Sie der Verarbeitung für Marketingzwecke</li>
+                </ul>
+                <p style="margin-top: 1rem;">Kontaktieren Sie uns unter <strong>datenschutz@productivelab.at</strong> um diese Rechte geltend zu machen.</p>
+            </div>
+
+            <h3>9. Sicherheit</h3>
+            <div class="content-box">
+                <p>Wir setzen technische und organisatorische Maßnahmen zum Schutz Ihrer Daten um:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>SSL/TLS-Verschlüsselung aller Übertragungen</li>
+                    <li>Passwort-Hashing und Verschlüsselung sensibeler Daten</li>
+                    <li>Regelmäßige Sicherheits-Audits</li>
+                    <li>Zugriffskontrolle und Mitarbeiter-Training</li>
+                    <li>Datensicherungen und Disaster-Recovery-Pläne</li>
+                </ul>
+            </div>
+
+            <h3>10. Google Analytics</h3>
+            <div class="content-box">
+                <p>Diese Website verwendet Google Analytics zur Analyse von Besucherverhalten. Google Analytics verwendet Cookies, um Ihre Besuche zu verfolgen.</p>
+                <p style="margin-top: 0.5rem;">Google verarbeitet die Daten und erstellt Berichte über Website-Aktivitäten. Diese Daten können an Dritte übertragen werden, wenn Google gesetzlich dazu verpflichtet ist.</p>
+                <p style="margin-top: 0.5rem;"><strong>IP-Anonymisierung:</strong> Ihre IP wird anonymisiert, bevor sie an Google gesendet wird.</p>
+                <p style="margin-top: 0.5rem;">Weitere Informationen: <a href="https://policies.google.com/privacy" style="color: var(--primary-color);">Google Datenschutzerklärung</a></p>
+            </div>
+
+            <h3>11. Datenschutzverletzungen</h3>
+            <div class="content-box">
+                <p>Bei einer Datenschutzverletzung werden wir unverzüglich (spätestens 72 Stunden nach Kenntnisnahme):</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Die Datenschutz-Behörde benachrichtigen</li>
+                    <li>Betroffene Personen benachrichtigen (wenn hohes Risiko besteht)</li>
+                </ul>
+            </div>
+
+            <h3>12. Kontakt und Beschwerden</h3>
+            <div class="content-box">
+                <p><strong>Datenschutzfragen:</strong> datenschutz@productivelab.at</p>
+                <p><strong>Österreichische Datenschutzbehörde:</strong><br>
+                Wickenburggasse 8, 1080 Wien<br>
+                Tel: +43 1 52 152-0</p>
+            </div>
+        </section>
+
+        <!-- Kontakt Section -->
+        <section id="kontakt" class="section">
+            <h2>Kontaktieren Sie uns</h2>
+            <p>Haben Sie Fragen zu FocusFlow? Wir helfen gerne weiter.</p>
+
+            <div class="contact-form">
+                <form onsubmit="event.preventDefault(); alert('Demo: Das Formular wurde eingereicht.');">
+                    <div class="form-group">
+                        <label for="kontakt-name">Name <span class="required">*</span></label>
+                        <input type="text" id="kontakt-name" name="name" required aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kontakt-email">E-Mail <span class="required">*</span></label>
+                        <input type="email" id="kontakt-email" name="email" required aria-required="true">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kontakt-phone">Telefon (optional)</label>
+                        <input type="tel" id="kontakt-phone" name="phone">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kontakt-category">Anfrage zu <span class="required">*</span></label>
+                        <select id="kontakt-category" name="category" required aria-required="true">
+                            <option value="">-- Bitte wählen --</option>
+                            <option value="support">Technischer Support</option>
+                            <option value="sales">Vertrieb</option>
+                            <option value="partnership">Partnerschaft</option>
+                            <option value="general">Allgemeine Anfrage</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="kontakt-message">Nachricht <span class="required">*</span></label>
+                        <textarea id="kontakt-message" name="message" required aria-required="true"></textarea>
+                    </div>
+
+                    <button type="submit" class="cta-button">Nachricht senden</button>
+                </form>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <h4>📧 E-Mail</h4>
+                    <p><a href="mailto:support@productivelab.at" style="color: var(--primary-color);">support@productivelab.at</a></p>
+                    <p style="font-size: 0.875rem; color: var(--text-light);">Antwort innerhalb von 24 Stunden</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>📞 Telefon</h4>
+                    <p><a href="tel:+43143564890" style="color: var(--primary-color);">+43 1 4356 4890</a></p>
+                    <p style="font-size: 0.875rem; color: var(--text-light);">Mo-Fr: 9:00-17:00 Uhr</p>
+                </div>
+
+                <div class="info-card">
+                    <h4>📍 Standort</h4>
+                    <p>Technologiestraße 42<br>1020 Wien, Österreich</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Impressum Section -->
+        <section id="impressum" class="section">
+            <h2>Impressum</h2>
+            <p><strong>Gültig ab:</strong> Januar 2026 | <strong>Zuletzt aktualisiert:</strong> Januar 2026</p>
+
+            <h3>Angaben gemäß § 24 Mediengesetz (Österreich)</h3>
+            <div class="content-box">
+                <h4>Medieninhaber und Herausgeber:</h4>
+                <p><strong>ProductiveLab GmbH</strong><br>
+                Technologiestraße 42<br>
+                1020 Wien<br>
+                Österreich</p>
+
+                <h4 style="margin-top: 1.5rem;">Geschäftsführung:</h4>
+                <p>Julia Schmidt, CEO<br>
+                Thomas Weber, CTO</p>
+
+                <h4 style="margin-top: 1.5rem;">Registergericht:</h4>
+                <p>Handelsgericht Wien<br>
+                Firmenbuch-Nummer: FN 445823b</p>
+
+                <h4 style="margin-top: 1.5rem;">UID-Nummer:</h4>
+                <p>ATU 74652837</p>
+
+                <h4 style="margin-top: 1.5rem;">Kontaktinformationen:</h4>
+                <p>Telefon: +43 1 4356 4890<br>
+                E-Mail: <a href="mailto:info@productivelab.at" style="color: var(--primary-color);">info@productivelab.at</a><br>
+                Website: www.focusflow.at</p>
+            </div>
+
+            <h3>Redaktionelle Leitung</h3>
+            <div class="content-box">
+                <p><strong>Dr. Maria Huber</strong><br>
+                Projektmanagerin für Online-Kommunikation<br>
+                ProductiveLab GmbH</p>
+            </div>
+
+            <h3>Haftung und Urheberrecht</h3>
+            <div class="content-box">
+                <h4>Haftungsausschluss:</h4>
+                <p>Trotz sorgfältiger Kontrolle übernehmen wir keine Haftung für die Inhalte externer Links. Die Betreiber verlinkter Seiten tragen die Verantwortung für deren Inhalte.</p>
+
+                <h4 style="margin-top: 1rem;">Urheberrecht:</h4>
+                <p>Die auf dieser Website enthaltenen Inhalte und Werke sind Eigentum von ProductiveLab GmbH, soweit nicht anders angegeben. Die Vervielfältigung, Bearbeitung, Verbreitung und Nutzung in anderen elektronischen oder gedruckten Publikationen ist ohne ausdrückliche Zustimmung nicht gestattet.</p>
+            </div>
+
+            <h3>Geistiges Eigentum</h3>
+            <div class="content-box">
+                <h4>Marken:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li><strong>FocusFlow®</strong> - Angemeldet bei EUIPO unter Marke 019234567</li>
+                    <li><strong>ProductiveLab®</strong> - Angemeldet bei EUIPO unter Marke 019234568</li>
+                    <li><strong>PowerMode®</strong> - Angemeldet bei EUIPO unter Marke 019234569</li>
+                </ul>
+
+                <h4 style="margin-top: 1rem;">Software:</h4>
+                <p>FocusFlow ist lizenziert unter der propriätären Lizenz von ProductiveLab GmbH. Weitere Informationen finden Sie in der <a href="#lizenz" style="color: var(--primary-color);">Lizenzerklärung</a>.</p>
+            </div>
+
+            <h3>Datenschutz und Cookies</h3>
+            <div class="content-box">
+                <p>Informationen zum Datenschutz finden Sie in unserer <a href="#datenschutz" style="color: var(--primary-color);">Datenschutzerklärung</a>.</p>
+            </div>
+
+            <h3>Barrierefreiheit</h3>
+            <div class="content-box">
+                <p>ProductiveLab GmbH ist bestrebt, diese Website in Übereinstimmung mit den Web Content Accessibility Guidelines (WCAG) 2.2 Level AA barrierefreier zu gestalten. Wenn Sie Schwierigkeiten beim Zugriff auf Inhalte haben, kontaktieren Sie bitte: <a href="mailto:accessibility@productivelab.at" style="color: var(--primary-color);">accessibility@productivelab.at</a></p>
+            </div>
+        </section>
+
+        <!-- Accessibility Statement Section -->
+        <section id="barrierefreiheit" class="section">
+            <h2>Barrierefreiheitserklärung</h2>
+            <p><strong>Gültig ab:</strong> Januar 2026</p>
+
+            <h3>Verpflichtung zur Barrierefreiheit</h3>
+            <div class="content-box">
+                <p>ProductiveLab GmbH ist verpflichtet und bestrebt, diese Website barrierefreier zu gestalten. Wir wollen sicherstellen, dass alle Benutzer die Website nutzen können, unabhängig von ihren Fähigkeiten oder Beeinträchtigungen.</p>
+            </div>
+
+            <h3>Konformität mit Web Content Accessibility Guidelines (WCAG) 2.2</h3>
+            <div class="content-box">
+                <p>Diese Website strebt die Einhaltung der <strong>WCAG 2.2 Level AA</strong> an. Das bedeutet:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Überschriften mit korrekter Hierarchie (H1, H2, H3, etc.)</li>
+                    <li>Alternative Texte für alle Bilder und Grafiken</li>
+                    <li>Kontrastverhältnisse von mindestens 4,5:1 für normalen Text</li>
+                    <li>Volle Tastatur-Navigation ohne Mouse erforderlich</li>
+                    <li>Sichtbare Fokus-Indikatoren für alle interaktiven Elemente</li>
+                    <li>Semantisches HTML und WAI-ARIA Labels</li>
+                    <li>Kompatibilität mit Screen Readern</li>
+                    <li>Responsive Design für verschiedene Viewports</li>
+                </ul>
+            </div>
+
+            <h3>Umgesetzte Barrierefreiheits-Features</h3>
+            <div class="content-box">
+                <h4>Navigation:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Skip-Link am Anfang der Seite für direkten Zugang zum Hauptinhalt</li>
+                    <li>Aussagekräftige Aria-Labels für alle Navigation</li>
+                    <li>Konsistente Navigation auf allen Seiten</li>
+                </ul>
+
+                <h4 style="margin-top: 1rem;">Farben und Kontraste:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Alle Texte haben ein Kontrastverhältnis von mindestens 4,5:1</li>
+                    <li>Unterstützung für High Contrast Mode</li>
+                    <li>Farbcodierung wird nicht als einziges Erkennungsmittel verwendet</li>
+                </ul>
+
+                <h4 style="margin-top: 1rem;">Text und Lesbarkeit:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Klare, einfache Sprache ohne übermäßig komplexe Terminologie</li>
+                    <li>Sinnvolle Überschriften, die Seitenstruktur beschreiben</li>
+                    <li>Angemessene Schriftgrößen (mindestens 16px für Körpertext)</li>
+                    <li>Zeilenabstand für bessere Lesbarkeit</li>
+                </ul>
+
+                <h4 style="margin-top: 1rem;">Formularelemente:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Alle Formularfelder haben beschreibende Labels</li>
+                    <li>Erforderliche Felder sind mit * gekennzeichnet und via ARIA kommuniziert</li>
+                    <li>Fehlerhinweise sind deutlich sichtbar</li>
+                    <li>Tastaturfokus ist eindeutig erkennbar</li>
+                </ul>
+
+                <h4 style="margin-top: 1rem;">Links und Buttons:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Alle Links haben aussagekräftige Texte</li>
+                    <li>Sichtbare Fokus-Indikatoren</li>
+                    <li>Hover- und Focus-States sind visuell unterscheidbar</li>
+                </ul>
+            </div>
+
+            <h3>Bekannte Einschränkungen</h3>
+            <div class="content-box">
+                <p>Wir arbeiten kontinuierlich an der Verbesserung der Barrierefreiheit. Einige Seiten befinden sich noch in Überprüfung:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Einige externe Inhalte von Partnern könnten nicht vollständig WCAG-konform sein</li>
+                    <li>Ältere Browser-Versionen könnten bestimmte Accessibility-Features nicht vollständig unterstützen</li>
+                </ul>
+            </div>
+
+            <h3>Feedback und Verbesserungsanfragen</h3>
+            <div class="content-box">
+                <p>Falls Sie Probleme mit der Barrierefreiheit dieser Website feststellen, bitten wir Sie, uns Bescheid zu geben. Kontaktieren Sie uns:</p>
+                <p style="margin-top: 1rem;"><strong>E-Mail:</strong> <a href="mailto:accessibility@productivelab.at" style="color: var(--primary-color);">accessibility@productivelab.at</a><br>
+                <strong>Telefon:</strong> +43 1 4356 4890<br>
+                <strong>Antwortzeit:</strong> Wir werden Sie innerhalb von 5 Arbeitstagen kontaktieren</p>
+            </div>
+
+            <h3>Assistive Technologien</h3>
+            <div class="content-box">
+                <p>Diese Website wurde getestet mit:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>NVDA (Non-Visual Desktop Access) - Screen Reader für Windows</li>
+                    <li>JAWS (Job Access With Speech) - Premium Screen Reader</li>
+                    <li>VoiceOver - macOS und iOS Screen Reader</li>
+                    <li>Tastatur-Navigation (Tab, Enter, Escape)</li>
+                </ul>
+            </div>
+
+            <h3>Testing und Validierung</h3>
+            <div class="content-box">
+                <p>Diese Website wurde mit folgenden Tools überprüft:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>axe DevTools für automatisierte Accessibility-Checks</li>
+                    <li>WAVE (Web Accessibility Evaluation Tool)</li>
+                    <li>Lighthouse von Google Chrome</li>
+                    <li>Manuelle Tests mit Tastatur und Screen Readern</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Urheberrecht / Medienlizenzen Section -->
+        <section id="medienlizenzen" class="section">
+            <h2>Medienlizenzen und Urheberrechte</h2>
+            <p>Diese Website verwendet verschiedene Medienarten. Hier dokumentieren wir alle verwendeten Medien und ihre Lizenzen.</p>
+
+            <h3>Verwendete Ressourcen</h3>
+            
+            <h4>Bilder und Grafiken</h4>
+            <div class="content-box">
+                <table>
+                    <tr>
+                        <th>Ressource</th>
+                        <th>Quelle</th>
+                        <th>Lizenz</th>
+                        <th>Verwendung</th>
+                    </tr>
+                    <tr>
+                        <td>FocusFlow Logo (🎯)</td>
+                        <td>Eigenerzeugnis</td>
+                        <td>© ProductiveLab GmbH</td>
+                        <td>Markenidentität</td>
+                    </tr>
+                    <tr>
+                        <td>PowerMode Logo (⚡)</td>
+                        <td>Eigenerzeugnis</td>
+                        <td>© ProductiveLab GmbH</td>
+                        <td>Markenidentität</td>
+                    </tr>
+                    <tr>
+                        <td>Symbole (📧, 📞, 📍, etc.)</td>
+                        <td>Unicode Standard 15.0</td>
+                        <td>Gemeinfrei (Public Domain)</td>
+                        <td>Dekoration</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h4 style="margin-top: 1.5rem;">Schriftarten</h4>
+            <div class="content-box">
+                <table>
+                    <tr>
+                        <th>Schriftart</th>
+                        <th>Quelle</th>
+                        <th>Lizenz</th>
+                        <th>Verwendung</th>
+                    </tr>
+                    <tr>
+                        <td>Segoe UI</td>
+                        <td>Microsoft</td>
+                        <td>Proprietär (Systemschriftart)</td>
+                        <td>Haupttext</td>
+                    </tr>
+                    <tr>
+                        <td>Fallback: Tahoma, Geneva, Verdana</td>
+                        <td>Systemschriftarten</td>
+                        <td>Proprietär / Gemeinfrei</td>
+                        <td>Fallback Fonts</td>
+                    </tr>
+                </table>
+            </div>
+
+            <h4 style="margin-top: 1.5rem;">Farben und Design</h4>
+            <div class="content-box">
+                <p>Das Farbschema wurde von ProductiveLab GmbH selbst entwickelt:</p>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Primärfarbe: Blau (#2563eb) - Sicherheit und Vertrauen symbolisierend</li>
+                    <li>Sekundärfarbe: Dunkelblau (#1e40af) - Professionelle Tiefe</li>
+                    <li>Akzentfarbe: Hellblau (#60a5fa) - Freundlichkeit und Zugänglichkeit</li>
+                    <li>Erfolgfarbe: Grün (#10b981) - Positive Bestätigungen</li>
+                </ul>
+            </div>
+
+            <h3>Externe Inhalte</h3>
+            <div class="content-box">
+                <h4>Google Analytics</h4>
+                <p><strong>Service:</strong> Website-Analyse<br>
+                <strong>Datenschutz:</strong> Siehe <a href="#datenschutz" style="color: var(--primary-color);">Datenschutzerklärung</a></p>
+
+                <h4 style="margin-top: 1rem;">Externe Links</h4>
+                <p>Diese Website enthält Links zu externen Websites. Wir sind nicht verantwortlich für deren Inhalte oder Lizenzen.</p>
+            </div>
+
+            <h3>Lizenzbedingungen für Website-Inhalte</h3>
+            <div class="content-box">
+                <p><strong>© 2026 ProductiveLab GmbH. Alle Rechte vorbehalten.</strong></p>
+                
+                <h4 style="margin-top: 1rem;">Was Sie NICHT tun dürfen:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Website-Inhalte reproduzieren oder verbreiten</li>
+                    <li>Marken, Logos oder Grafiken verwenden ohne Genehmigung</li>
+                    <li>Website klauen oder Inhalte scrapen</li>
+                    <li>Design oder Code mit anderen teilen</li>
+                    <li>Diese Website als Ihre eigene ausgeben</li>
+                </ul>
+
+                <h4 style="margin-top: 1rem;">Was Sie tun dürfen:</h4>
+                <ul style="margin-left: 2rem; margin-top: 0.5rem;">
+                    <li>Website zum persönlichen Informationszweck besuchen</li>
+                    <li>Inhalte für persönliche, nicht-kommerzielle Zwecke zitieren (mit Quellenangabe)</li>
+                    <li>Links auf die Website setzen</li>
+                    <li>Feedback und Verbesserungsvorschläge geben</li>
+                </ul>
+            </div>
+
+            <h3>Meldung von Lizenzverstößen</h3>
+            <div class="content-box">
+                <p>Wenn Sie feststellen, dass auf dieser Website Ihre Urheberrechte verletzt werden, kontaktieren Sie uns bitte sofort:</p>
+                <p style="margin-top: 1rem;"><strong>E-Mail:</strong> <a href="mailto:legal@productivelab.at" style="color: var(--primary-color);">legal@productivelab.at</a><br>
+                <strong>Telefon:</strong> +43 1 4356 4890<br>
+                <strong>Adresse:</strong> ProductiveLab GmbH, Technologiestraße 42, 1020 Wien</p>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Produkt</h4>
+                <ul>
+                    <li><a href="#produkt">Funktionen</a></li>
+                    <li><a href="#preise">Preismodell</a></li>
+                    <li><a href="#">Roadmap</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Unternehmen</h4>
+                <ul>
+                    <li><a href="#ueber-uns">Über uns</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                    <li><a href="#">Karriere</a></li>
+                    <li><a href="#">Partner</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Rechtliches</h4>
+                <ul>
+                    <li><a href="#datenschutz">Datenschutz</a></li>
+                    <li><a href="#lizenz">Lizenz</a></li>
+                    <li><a href="#impressum">Impressum</a></li>
+                    <li><a href="#barrierefreiheit">Barrierefreiheit</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Kontakt</h4>
+                <ul>
+                    <li><a href="mailto:support@productivelab.at">support@productivelab.at</a></li>
+                    <li><a href="tel:+43143564890">+43 1 4356 4890</a></li>
+                    <li>Wien, Österreich</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 ProductiveLab GmbH. Alle Rechte vorbehalten. | <a href="#barrierefreiheit" style="color: var(--accent-color);">Barrierefreiheitserklärung</a></p>
+        </div>
+    </footer>
 </body>
+>>>>>>> origin/main
 </html>

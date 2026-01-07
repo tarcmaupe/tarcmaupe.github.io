@@ -1,10 +1,12 @@
-# NovaSoft - Statischer Webshop (Demo)
+# tarcmaupe.github.io — NovaSoft Demo Webshop
 
-Dieses Repository enthält eine statische Demo-Website mit folgenden Seiten:
+Dieses Repository enthält eine statische Demo-Website (NovaSoft) und wird im Rahmen von "Daten- und Informatikrecht Praxisbeispiel 1" verwendet.
+
+Übersicht der Seiten:
 
 - `index.html` — Startseite mit Produktübersicht
 - `about.html` — Firmen- und Markeninformationen
-- `shop.html` — Shop-Informationen & Bezahlmodelle (Mock)
+- `shop.html` — Interaktive Demo des Shops (mock)
 - `kontakt.html` — Kontaktformular (gemockt)
 - `impressum.html` — Impressum
 - `datenschutz.html` — Datenschutzerklärung (Beispieltext)
@@ -12,18 +14,13 @@ Dieses Repository enthält eine statische Demo-Website mit folgenden Seiten:
 - `zuganglichkeit.html` — Barrierefreiheitserklärung
 - `credits.md` — Lizenzen & Quellen der Medien
 
-Deployment: Diese Seite kann statisch auf GitHub Pages oder Cloudflare Pages gehostet werden.
-
-Prüfhinweise (Barrierefreiheit):
-- Benutzen Sie WAVE oder axe DevTools für ein vollständiges Audit vor Livegang.
-- Testen Sie mit Tastatur, Screenreader (NVDA/VoiceOver) und verschiedenen Kontrast-/Vergrößerungseinstellungen.
+Hinweise:
+- Diese Demo ist nicht für den Produktivbetrieb vorgesehen; prüfen Sie rechtliche Texte vor einer Veröffentlichung.
+- Führen Sie ein Accessibility-Audit (z. B. WAVE / axe) und manuelle Tests mit Tastatur und Screenreadern durch.
 
 Deployment (Beispiel GitHub Pages):
-1. Neues Repository auf GitHub erstellen (z. B. `novasoft-webshop`).
-2. Dateien committen und pushen: `git init && git add . && git commit -m "Initial" && git branch -M main && git remote add origin <URL> && git push -u origin main`.
-3. In den Repository-Einstellungen GitHub Pages aktivieren (Branch `main` / `/ (root)`).
+1. Repository auf GitHub vorbereiten und die Dateien pushen.
+2. In den Repository-Einstellungen GitHub Pages aktivieren (Branch `main` / Root).
 
-Testing & Audit:
-- Führen Sie ein automatisiertes Audit mit axe (Browser Extension) durch und dokumentieren Sie die Fehlermeldungen.
-- Manuelle Prüfungen: Tab-Reihenfolge, Form-Labels, Fokus-Indikatoren, kontrastarme Elemente.
-- Erstellen Sie eine kurze Prüfliste und hängen Sie die Screenshots der Tools an (z. B. in `docs/audit/`).
+Projekt-Zweck:
+- Lehrbeispiel im Kurs "Daten- und Informatikrecht" und gleichzeitig eine Beispielimplementierung einer barrierefreien, statischen Website.
