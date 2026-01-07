@@ -3,7 +3,7 @@
 Dieses Dokument listet die verwendeten Medienquellen und deren Lizenzen auf.
 
 ## Bilder & Grafiken
-- **Marken & Logos** (NovaSoft Wortmarke, Bildmarke, Kombiniert):
+- **Marken & Logos** (FocusFlow Wortmarke, Bildmarke, Kombiniert):
   - Erstellt mit: Generativer KI (via SVG-Code)
   - Lizenz: CC0 / Public Domain (da als einfache geometrische Formen/Code generiert)
   - Urheber: Demo-Content für Übung
@@ -35,4 +35,4 @@ Dieses Dokument listet die verwendeten Medienquellen und deren Lizenzen auf.
 ## Eigene Inhalte
 - Alle Texte und Marken auf dieser Demo-Website wurden für die Übung erstellt und sind fiktiv.
 
-Bei Fragen zu Lizenzen: legal@novasoft.example
+Bei Fragen zu Lizenzen: legal@focusflow.example

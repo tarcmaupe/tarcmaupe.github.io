@@ -1,6 +1,6 @@
-# tarcmaupe.github.io — NovaSoft Demo Webshop
+# tarcmaupe.github.io — FocusFlow Demo Webshop
 
-Dieses Repository enthält eine statische Demo-Website (NovaSoft) und wird im Rahmen von "Daten- und Informatikrecht Praxisbeispiel 1" verwendet.
+Dieses Repository enthält eine statische Demo-Website (FocusFlow) und wird im Rahmen von "Daten- und Informatikrecht Praxisbeispiel 1" verwendet.
 
 Übersicht der Seiten:
 

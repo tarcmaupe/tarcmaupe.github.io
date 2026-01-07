@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 100" aria-labelledby="title" role="img">
-  <title id="title">NovaSoft Wort-Bild-Marke</title>
-  <circle cx="50" cy="50" r="40" fill="#0b5fff"/>
-  <path d="M38 68 V32 L62 68 V32" stroke="white" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="110" y="65" font-family="sans-serif" font-size="48" font-weight="bold" fill="#0b1b2b">NovaSoft</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" role="img" aria-label="FocusFlow Logo">
+  <circle cx="50" cy="50" r="45" fill="#0b5fff"/>
+  <text x="50" y="62" text-anchor="middle" font-size="34" fill="#fff" font-family="system-ui, -apple-system, sans-serif" font-weight="bold" letter-spacing="-2">FF</text>
+  <text x="115" y="66" font-family="system-ui, -apple-system, sans-serif" font-weight="bold" font-size="50" fill="#0b1b2b">FocusFlow</text>
 </svg>
